@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi, I'm Jasmitha! 👋
+
+Electronics & Computer Engineering Undergraduate @ MIT Bengaluru
 
 <!--
 **jasmithathuraka/jasmithathuraka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
